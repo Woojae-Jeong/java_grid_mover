@@ -55,6 +55,6 @@ class GridMoverTest {
     void 복수_명령을_한_번에_처리할_수_있다() {
         GridMover mover = new GridMover(5, 5);
         mover.moveAll(new String[]{"R", "R", "D", "DL"});
-        assertArrayEquals(new int[]{1, 1}, mover.getPosition());
+        assertArrayEquals(new int[]{2, 1}, mover.getPosition());
     }
 }
